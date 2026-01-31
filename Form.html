@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form</title
+<h1>
+ <style>
+    body { 
+        font-family: Arial, sans-serif;
+    }
+
+    form {
+        background-color: #7049f0;
+        width: 400px;
+        padding: 20px;
+        border-radius: 8px;
+    }
+    textarea {
+        background-color: #f3f3ab;
+    }
+    .submit-btn {
+        background-color: green;
+        color: white;
+        padding: 8px 15px;
+        border: none;
+        cursor: pointer;
+        }
+        .reset-btn {
+            background-color: rgb(240, 42, 7);
+            color: rgb(237, 225, 225);
+            padding: 8px 15px;
+            border: none;
+            cursor: pointer;
+        }
+        </style>
+
+        </head>
+        <body>
+        
+        <form>
+            
+                <h2>Subscribe to Aquarius Horoscopes</h2><br>
+            </fieldset>
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="fname"><br><br>
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lname"><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+            
+            <label for="topic">Select Topic:</label>
+            <select id="topic" name="topic">
+                <option>Love</option>
+                <option>Friendships</option>
+                <option>Personality</option>
+            </select><br><br>
+            <fieldset>
+                <legend>Email Horoscope</legend>
+
+                <input type="radio" name="level" value="daily"> Daily<br>
+                <input type="radio" name="level" value="Weekly"> Weekly<br>
+                <input type="radio" name="level" value="Monthly"> Monthly<br>
+            </fieldset>
+
+            <br>
+
+            <label for="comment">Comments:</label><br>
+            <textarea id="comment" name="comment" rows="4" cols="30"></textarea><br><br>
+
+            <input type="submit" value="Submit" class="submit-btn">
+            <input type="reset" value="Reset" class="reset-btn">
+        </form>
